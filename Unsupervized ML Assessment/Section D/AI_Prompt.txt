@@ -1,0 +1,7 @@
+Create a simple Python program for food delivery customer segmentation using K-Means clustering.
+
+Generate 150 customers with monthly orders, average spending and average rating.
+
+Use StandardScaler, Elbow Method, K-Means clustering and PCA. Print cluster counts and centroid values. Display the Elbow Method graph and PCA scatter plot.
+
+Use simple Python code that is easy for a beginner to understand.
